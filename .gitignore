@@ -1,0 +1,13 @@
+# ROS 2 colcon workspace derleme ciktilari
+build/
+install/
+log/
+
+# Python gecici dosyalari
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Editor ve sistem dosyalari
+.vscode/
+.DS_Store
